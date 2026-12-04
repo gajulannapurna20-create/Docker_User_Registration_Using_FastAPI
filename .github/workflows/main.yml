@@ -4,10 +4,10 @@ name: CI/CD for FastAPI Docker Application
 on:
   push:
     branches:
-      - main
+      - master
   pull_request:
     branches:
-      - main
+      - master
 
 jobs:
 
@@ -86,7 +86,7 @@ jobs:
       - build-and-test
       - dockerbuild
 
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 
     steps:
       - name: Checkout code
